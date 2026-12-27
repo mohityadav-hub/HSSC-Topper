@@ -6,7 +6,8 @@
     "file": "ca_2026_12_weekly.json",
     "count": 35,
     "durationMin": 25,
-    "breakdown": "10 Haryana • 15 National • 10 International"
+    "breakdown": "10 Haryana • 15 National • 10 International",
+    "rev": 2
   },
   {
     "id": "ca_2026_12_27",
@@ -15,6 +16,7 @@
     "file": "ca_2026_12_27.json",
     "count": 50,
     "durationMin": 30,
-    "breakdown": "18 Haryana • 17 National • 15 International"
+    "breakdown": "18 Haryana • 17 National • 15 International",
+    "rev": 1
   }
 ]
