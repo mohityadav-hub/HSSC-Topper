@@ -1,5 +1,14 @@
 [
   {
+    "id": "ca_2026_12_weekly",
+    "date": "27 Dec 2026 • Weekly",
+    "title": "Weekly Top Current Affairs (Dec Week 4)",
+    "file": "ca_2026_12_weekly.json",
+    "count": 35,
+    "durationMin": 25,
+    "breakdown": "10 Haryana • 15 National • 10 International"
+  },
+  {
     "id": "ca_2026_12_27",
     "date": "27 Dec 2026",
     "title": "Daily Current Affairs • 27 Dec 2026",
